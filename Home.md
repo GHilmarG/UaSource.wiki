@@ -1,3 +1,4 @@
 Welcome to the Ua wiki!
 
-the code is the manual
+The code is the manual
+
