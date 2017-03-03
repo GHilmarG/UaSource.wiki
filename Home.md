@@ -48,7 +48,15 @@
 ##  Getting help
 
   You can get help on the use of Úa in the same way as you would get help on
-  various in-build matlab commands by writing `help Ua'  in the matlab command
-  line,  or `doc Ua'. Most m-files that are part of the Ua program have some
-  inbuild help text, for example try `doc Ua2D_DefaultParameters'.
+  various in-build matlab commands by writing 
+
+     help Ua  
+
+in the matlab command line,  or 
+
+    doc Ua 
+
+Most m-files that are part of the Ua program have some inbuild help text, for example try 
+
+    doc Ua2D_DefaultParameters
  
