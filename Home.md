@@ -1,7 +1,7 @@
- # Úa
+# Úa
 
-A finite-element ice-flow model.
-  
+## A finite-element ice-flow model.
+##   
   Flow approximations: Shallow Ice Sheet Flow Approximation (SSHEET or SIA)
                        Shallow Ice Stream Flow Approximation (SSTREAM or SSA)
                        Hybrid combinations of SIA and SSA (already implemented,
@@ -9,7 +9,7 @@ A finite-element ice-flow model.
  
   The code is developed by Hilmar Gudmundsson (ghg@bas.ac.uk).
  
- % Running Úa
+## Running Úa
  
   1) Add the folder with the Úa m-files, and its subfolders, to your matlab
   path. This can be done using the 'Home/Set' Path menu item, or from the
@@ -35,7 +35,7 @@ A finite-element ice-flow model.
  
   Now you can run Úa from within Matlab by writing:
  
-  >>Ua [Ret]
+    Ua [Ret]
  
   Summary: Before running Ua do for example:
  
@@ -44,7 +44,9 @@ A finite-element ice-flow model.
     UaHomeDirectory=getenv('UaHomeDirectory'); addpath(genpath(UaHomeDirectory))
  
   Then run Ua from the Source directory to see if everyting is OK.
- % Getting help
+
+##  Getting help
+
   You can get help on the use of Úa in the same way as you would get help on
   various in-build matlab commands by writing `help Ua'  in the matlab command
   line,  or `doc Ua'. Most m-files that are part of the Ua program have some
