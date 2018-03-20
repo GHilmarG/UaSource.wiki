@@ -7,7 +7,7 @@
                        Hybrid combinations of SIA and SSA (already implemented,
                        but still being developed further...)
  
-  The code is developed by Hilmar Gudmundsson (ghg@bas.ac.uk).
+  The code is developed by Hilmar Gudmundsson (hilmar.gudmundsson@northumbria.ac.uk).
 
 The code is written in Matlab and to run the model you need a Matlab installation.
 No special toolboxes are required, however, some optional features can only be used with toolboxes such as the Optimisation and the Machine Learning toolboxes. 
