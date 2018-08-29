@@ -9,18 +9,16 @@ The model is based on a vertically integrated formulation of the momentum equati
 
 The ice-flow equations are solved on an unstructured mesh consisting of linear, quadratic or cubic triangular elements. Various meshing options are available, including automated mesh refinement and coarsening. Inversion for model parameters is done using the adjoint method. Forward time integration can be done in a fully coupled manner, and the resulting non-linear system is solved using the Newton-Raphson method. 
 
-Flow approximations: Shallow Ice Sheet Flow Approximation (SSHEET or SIA)
-                       Shallow Ice Stream Flow Approximation (SSTREAM or SSA)
-                       Hybrid combinations of SIA and SSA (already implemented,
-                       but still being developed further...)
- 
-  The code is developed by Hilmar Gudmundsson (hilmar.gudmundsson@northumbria.ac.uk).
+The code is developed by Hilmar Gudmundsson (hilmar.gudmundsson@northumbria.ac.uk).
 
-The code is written in Matlab and to run the model you need a Matlab installation.
-No special toolboxes are required, however, some optional features can only be used with toolboxes such as the Optimisation and the Machine Learning toolboxes. 
- 
+A weekly-long international user meeting and workshop is held annually, usually in early June. 
+
 ## Running Úa
  
+The code is written in Matlab and to run the model you need a Matlab installation.
+No special toolboxes are required, however, some optional features can only be used with toolboxes such as the Optimisation and the Machine Learning toolboxes. 
+
+
   1) Add the folder with the Úa m-files, and its subfolders, to your matlab
   path. This can be done using the 'Home/Set' Path menu item, or from the
   command prompt doing something like:
