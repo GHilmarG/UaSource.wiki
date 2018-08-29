@@ -7,6 +7,11 @@
 
 The model is based on a vertically integrated formulation of the momentum equations and can be used to simulate the flow of large ice sheets such as the Antarctic and the Greenland Ice Sheets, ice caps and mountain glaciers.  
 
+Various meshing options are available, including automated mesh refinement and coarsening. Inversion for model parameters is done using the adjoint method. Forward time integration can be done in a fully coupled manner, and the corresponding non-linear system is solved using the Newton-Raphson method. 
+
+
+
+
 
 Flow approximations: Shallow Ice Sheet Flow Approximation (SSHEET or SIA)
                        Shallow Ice Stream Flow Approximation (SSTREAM or SSA)
