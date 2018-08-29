@@ -2,7 +2,13 @@
 
 ## A finite-element ice-flow model.
 ##   
-  Flow approximations: Shallow Ice Sheet Flow Approximation (SSHEET or SIA)
+
+Úa is a finite-element ice-flow model developed at the University of Northumbria, Newcastle, UK. 
+
+The model is based on a vertically integrated formulation of the momentum equations and can be used to simulate the flow of large ice sheets such as the Antarctic and the Greenland Ice Sheets, ice caps and mountain glaciers.  
+
+
+Flow approximations: Shallow Ice Sheet Flow Approximation (SSHEET or SIA)
                        Shallow Ice Stream Flow Approximation (SSTREAM or SSA)
                        Hybrid combinations of SIA and SSA (already implemented,
                        but still being developed further...)
