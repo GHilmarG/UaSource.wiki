@@ -3,7 +3,7 @@
 ## A finite-element ice-flow model.
 ##   
 
-Úa is a finite-element ice-flow model developed at the University of Northumbria, Newcastle, UK, developed by Hilmar Gudmundsson (hilmar.gudmundsson@northumbria.ac.uk).
+Úa is a finite-element ice-flow model developed at the University of Northumbria, Newcastle, UK, by Hilmar Gudmundsson (hilmar.gudmundsson@northumbria.ac.uk).
 
 The model is based on a vertically integrated formulation of the momentum equations and can be used to simulate the flow of large ice sheets such as the Antarctic and the Greenland Ice Sheets, ice caps and mountain glaciers.  
 
