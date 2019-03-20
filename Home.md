@@ -22,40 +22,34 @@ A weekly-long international user meeting and workshop is held annually, usually 
 The code is written in Matlab and to run the model you need a Matlab installation.
 No special toolboxes are required, however, some optional features can only be used with toolboxes such as the Optimisation and the Machine Learning toolboxes. 
 
+Installing Úa is as simple as copying the source files into a folder and then adding that folder, and its sub-folders, to the Matlab path.
 
-  1) Add the folder with the Úa m-files, and its subfolders, to your matlab
-  path. This can be done using the 'Home/Set' Path menu item, or from the
-  command prompt doing something like:
+You can, for example, do this from the Matlab command line as:
+
+   addpath(genpath('MyUaSourceFileFolder'))
  
-    addpath(genpath('MyUaSourceFileFolder'))
- 
-  2) Define the Matlab environmental variable 'UaHomeDirectory'.
-     This can for example be done as follows:
- 
-    setenv('UaHomeDirectory','MyUaSourceFileFolder')
- 
-  3) If using the mesh generator `gmsh' (almost always the case) then also
-     define the Matlab environmental variable 'GmshHomeDirectory'. The gmsh
-     program for windows is in a subfolder of Ua/Source So if you are running
-     windows
+So for example if you have cloned the source directory from github into a local folder on your own computer with the name:
+
+     C:\Users\Hilmar\Ua\UaSource
+
+then add that folder to the matlab path as:
+
+     addpath(genpath('C:\Users\Hilmar\Ua\UaSource')
+
+
+You can quickly test if everything is OK by going into the UaSource directory and at the matlab command line do:
+
+    Ua [return]
+
+
+Note: Úa uses the mesh generator 'mesh2d' and no further steps are required if you just want to use that mesh generator.
+
+##  External mesh generator
+If in addition to 'mesh2d' you also want to use the external mesh generator `gmsh' then define the Matlab environmental variable 'GmshHomeDirectory' as:
  
     setenv('GmshHomeDirectory','MyDrive/Ua/Source/gmsh-2.12.0-Windows')
  
-  will do. Alternativily you might want to install your own copy of gmsh. If
-  running on a Unix system, then most likely gmsh can be called without the need
-  to set the Matlab environmental variable 'GmshHomeDirectory'.
  
-  Now you can run Úa from within Matlab by writing:
- 
-    Ua [Ret]
- 
-  Summary: Before running Ua do for example:
- 
-    setenv('UaHomeDirectory','C:\cygwin64\home\Hilmar\ghg\Ua\Source')
-    setenv('GmshHomeDirectory','C:\cygwin64\home\Hilmar\ghg\Ua\Source\gmsh-2.12.0-Windows')
-    UaHomeDirectory=getenv('UaHomeDirectory'); addpath(genpath(UaHomeDirectory))
- 
-  Then run Ua from the Source directory to see if everyting is OK.
 
 ##  Getting help
 
