@@ -26,7 +26,7 @@ Installing Úa is as simple as copying the source files into a folder and then a
 
 You can, for example, do this from the Matlab command line as:
 
-   addpath(genpath('MyUaSourceFileFolder'))
+     addpath(genpath('MyUaSourceFileFolder'))
  
 So for example if you have cloned the source directory from github into a local folder on your own computer with the name:
 
