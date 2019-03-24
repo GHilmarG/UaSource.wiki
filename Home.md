@@ -45,7 +45,13 @@ You can quickly test if everything is OK by going into the UaSource directory an
 Note: Úa uses the mesh generator 'mesh2d' and no further steps are required if you just want to use that mesh generator.
 
 There are many different ways of copying/cloning a repository from GitHub. You can for example download it as zip file.    
+While not strictly necessary it is presumably best to make sure you have git installed locally. You can intal git at:
+ 
+     https://git-scm.com/downloads
 
+You can the write on the git command line:
+
+     git clone https://github.com/GHilmarG/UaSource.git
 
 ##  External mesh generator
 If in addition to 'mesh2d' you also want to use the external mesh generator `gmsh' then define the Matlab environmental variable 'GmshHomeDirectory' as:
