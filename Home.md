@@ -17,7 +17,7 @@ Forward time integration can be done in a fully coupled manner, and the resultin
 
 A weekly-long international user meeting and workshop is held annually, usually in early June. 
 
-## Running Úa
+## Installing Úa
  
 The code is written in Matlab and to run the model you need a Matlab installation.
 No special toolboxes are required, however, some optional features can only be used with toolboxes such as the Optimisation and the Machine Learning toolboxes. 
@@ -44,12 +44,22 @@ You can quickly test if everything is OK by going into the UaSource directory an
 
 Note: Úa uses the mesh generator 'mesh2d' and no further steps are required if you just want to use that mesh generator.
 
+There are many different ways of copying/cloning a repository from GitHub. You can for example download it as zip file.    
+
+
 ##  External mesh generator
 If in addition to 'mesh2d' you also want to use the external mesh generator `gmsh' then define the Matlab environmental variable 'GmshHomeDirectory' as:
  
     setenv('GmshHomeDirectory','MyDrive/Ua/Source/gmsh-2.12.0-Windows')
  
- 
+ ## Running Úa
+
+You run Ua from the Matlab command line by writing:
+
+Ua [Ret]
+
+All run-specific input files should be in the local directory. 
+
 
 ##  Getting help
 
