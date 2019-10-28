@@ -1,6 +1,6 @@
 # Úa
 
-![](https://github.com/GHilmarG/UaSource/blob/master/Data/Ua.png)
+![](https://github.com/GHilmarG/UaSource/blob/alpha/Data/UaLogo.png)
 
 ## A finite-element ice-flow model.
 ##   
