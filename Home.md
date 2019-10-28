@@ -60,7 +60,7 @@ You can the write on the git command line:
 ##  External mesh generator
 If in addition to 'mesh2d' you also want to use the external mesh generator `gmsh' then define the Matlab environmental variable 'GmshHomeDirectory' as:
  
-    setenv('GmshHomeDirectory','MyDrive/Ua/Source/gmsh-2.12.0-Windows')
+    setenv('GmshHomeDirectory','MyDrive/Ua/Source/gmsh-4.4.1-Windows')
  
  ## Running Úa
 
