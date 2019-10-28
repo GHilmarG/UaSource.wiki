@@ -5,7 +5,6 @@
 ## A finite-element ice-flow model.
 ##   
 
-![](https://github.com/GHilmarG/UaSource/blob/master/Data/AntarcticaMesh.png)
 
 Úa is a finite-element ice-flow model developed at the University of Northumbria, Newcastle, UK, by Hilmar Gudmundsson (hilmar.gudmundsson@northumbria.ac.uk).
 
@@ -86,3 +85,6 @@ Most m-files that are part of the Ua program have some inbuild help text, for ex
 
     doc Ua2D_DefaultParameters
  
+![](https://github.com/GHilmarG/UaSource/blob/master/Data/AntarcticaMesh.png)
+
+
