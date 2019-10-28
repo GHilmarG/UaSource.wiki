@@ -1,5 +1,5 @@
 # Úa
-![](https://github.com/GHilmarG/UaSource/blob/master/Data/AntarcticaMesh.png)
+![](https://github.com/GHilmarG/UaSource/blob/master/Data/Ua.png)
 
 ## A finite-element ice-flow model.
 ##   
