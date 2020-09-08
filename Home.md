@@ -9,8 +9,6 @@
 Úa is a finite-element ice-flow model developed at the University of Northumbria, Newcastle, UK, by Hilmar Gudmundsson (hilmar.gudmundsson@northumbria.ac.uk).
 
 
-10.5281/zenodo.3706624
-
 [![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.3706624.svg)](https://doi.org/10.5281/zenodo.3706624)
 
 
