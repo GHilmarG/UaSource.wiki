@@ -8,9 +8,12 @@
 
 Úa is a finite-element ice-flow model developed at the University of Northumbria, Newcastle, UK, by Hilmar Gudmundsson (hilmar.gudmundsson@northumbria.ac.uk).
 
+A weekly-long international user meeting and workshop is held annually, usually in early June. 
+
 
 [![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.3706624.svg)](https://doi.org/10.5281/zenodo.3706624)
 
+## Brief model description.
 
 The model is based on a vertically integrated formulation of the momentum equations and can be used to simulate the flow of large ice sheets such as the Antarctic and the Greenland Ice Sheets, ice caps and mountain glaciers. 
 
@@ -22,7 +25,7 @@ Ice-thickness positivity is enforced using the active set-method.
 
 Forward time integration can be done in a fully coupled manner, and the resulting non-linear system is solved using the Newton-Raphson method. 
 
-A weekly-long international user meeting and workshop is held annually, usually in early June. 
+
 
 ## Installing Úa
  
