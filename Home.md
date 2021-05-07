@@ -13,6 +13,10 @@ A weekly-long international user meeting and workshop is held annually, usually 
 
 [![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.3706624.svg)](https://doi.org/10.5281/zenodo.3706624)
 
+Examples of simulations using this code can be found in our YouTube channel.[YouTube channel](https://www.youtube.com/channel/UCO8NHJqmgg_bwJx0xKJDwcA)
+
+
+
 ## Brief model description.
 
 The model is based on a vertically integrated formulation of the momentum equations and can be used to simulate the flow of large ice sheets such as the Antarctic and the Greenland Ice Sheets, ice caps and mountain glaciers. 
