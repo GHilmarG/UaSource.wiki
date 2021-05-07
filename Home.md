@@ -25,6 +25,7 @@ Ice-thickness positivity is enforced using the active set-method.
 
 Forward time integration can be done in a fully coupled manner, and the resulting non-linear system is solved using the Newton-Raphson method. 
 
+A technical manual, the [Úa Compendium](https://github.com/GHilmarG/UaSource/blob/master/UaCompendium.pdf), provides a description of various mathematical and technical aspects of the model.  
 
 
 ## Installing Úa
