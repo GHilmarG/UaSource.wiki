@@ -13,7 +13,7 @@ A weekly-long international user meeting and workshop is held annually, usually 
 
 [![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.3706624.svg)](https://doi.org/10.5281/zenodo.3706624)
 
-Examples of simulations using this code can be found in our YouTube channel.[YouTube channel](https://www.youtube.com/channel/UCO8NHJqmgg_bwJx0xKJDwcA)
+Examples of simulations using this code can be found in our [YouTube channel](https://www.youtube.com/channel/UCO8NHJqmgg_bwJx0xKJDwcA).
 
 
 
