@@ -8,7 +8,7 @@
 
 Úa is a finite-element ice-flow model developed at the University of Northumbria, Newcastle, UK, by [Hilmar Gudmundsson](https://www.northumbria.ac.uk/about-us/our-staff/g/hilmar-gudmundsson/) (hilmar.gudmundsson@northumbria.ac.uk). 
 
-A weekly-long international user meeting and workshop is held annually, usually in early June. 
+A week-long international user meeting and workshop is held annually, usually in early June. 
 
 
 [![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.3706624.svg)](https://doi.org/10.5281/zenodo.3706624)
