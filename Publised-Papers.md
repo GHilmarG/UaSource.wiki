@@ -1,1 +1,67 @@
 Naughten, K. A., Holland, P. R., & De Rydt, J. (2023). Unavoidable future increase in West Antarctic ice-shelf melting over the twenty-first century. Nature Climate Change. https://doi.org/10.1038/s41558-023-01818-x
+
+Gudmundsson, G. H., Barnes, J. M., Goldberg, D. N., & Morlighem, M. (2023). Limited Impact of Thwaites Ice Shelf on Future Ice Loss From Geophysical Research Letters. 1–11. https://doi.org/10.1029/2023GL102880
+
+Hill, E. A., Urruty, B., Reese, R., Garbe, J., Gagliardini, O., Durand, G., Gillet-Chaulet, F., Gudmundsson, G. H., Winkelmann, R., Chekki, M., Chandler, D., & Langebroek, P. M. (2023). The stability of present-day Antarctic grounding lines – Part 1: No indication of marine ice sheet instability in the current geometry. The Cryosphere, 17(9), 3739–3759. https://doi.org/10.5194/tc-17-3739-2023
+
+Gerli, C., Rosier, S., & Gudmundsson, G. H. (2023). Activation of Existing Surface Crevasses Has Limited Impact on Grounding Line Flux of Antarctic Ice Streams. Geophysical Research Letters, 50(6). https://doi.org/10.1029/2022GL101687
+
+Schelpe, C. A. O., & Gudmundsson, G. H. (2023). Incorporating Horizontal Density Variations Into Large‐Scale Modeling of Ice Masses. Journal of Geophysical Research: Earth Surface, 128(2), 1–39. https://doi.org/10.1029/2022JF006744
+
+Barnes, J. M., & Gudmundsson, G. H. (2022). The predictive power of ice sheet models and the regional sensitivity of ice loss to basal sliding parameterisations: a case study of Pine Island and Thwaites glaciers, West Antarctica. The Cryosphere, 16(10), 4291–4304. https://doi.org/10.5194/tc-16-4291-2022
+
+Mitcham, T., & Gudmundsson, G. H. (2022). On the validity of the stress-flow angle as a metric for ice-shelf stability. Journal of Glaciology, 1–3. https://doi.org/10.1017/jog.2022.25
+
+Jordan, J. R., Gudmundsson, G. H., Jenkins, A., Stokes, C. R., Miles, B. W. J., & Jamieson, S. S. R. (2022). The sensitivity of Cook Glacier, East Antarctica, to changes in ice-shelf extent and grounding-line position. Journal of Glaciology, 68(269), 473–485. https://doi.org/10.1017/jog.2021.106
+
+Mitcham, T., Gudmundsson, G. H., & Bamber, J. L. (2022). The instantaneous impact of calving and thinning on the Larsen C Ice Shelf. The Cryosphere, 16(3), 883–901. https://doi.org/10.5194/tc-16-883-2022
+
+Santos, T. D., Barnes, J. M., Goldberg, D. N., Gudmundsson, G. H., & Morlighem, M. (2021). Drivers of change of Thwaites Glacier, West Antarctica, between 1995 and 2015. Geophysical Research Letters, 1–11. https://doi.org/10.1029/2021GL093102
+
+Hill, E. A., Rosier, S. H. R., Gudmundsson, G. H., & Collins, M. (2021). Quantifying the potential future contribution to global mean sea level from the Filchner–Ronne basin, Antarctica. The Cryosphere, 15(10), 4675–4702. https://doi.org/10.5194/tc-15-4675-2021
+
+Barnes, J. M., Dias dos Santos, T., Goldberg, D., Gudmundsson, G. H., Morlighem, M., & De Rydt, J. (2021). The transferability of adjoint inversion products between different ice flow models. The Cryosphere, 15(4), 1975–2000. https://doi.org/10.5194/tc-15-1975-2021
+
+Jones, R. S., Gudmundsson, G. H., Mackintosh, A. N., McCormack, F. S., & Whitmore, R. J. (2021). Ocean‐Driven and Topography‐Controlled Nonlinear Glacier Retreat During the Holocene: Southwestern Ross Sea, Antarctica. Geophysical Research Letters, 48(5), 1–10. https://doi.org/10.1029/2020GL091454
+
+De Rydt, J., Reese, R., Paolo, F. S., & Gudmundsson, G. H. (2021). Drivers of Pine Island Glacier speed-up between 1996 and 2016. The Cryosphere, 15(1), 113–132. https://doi.org/10.5194/tc-15-113-2021
+
+Ranganathan, M., Minchew, B., Meyer, C. R., & Gudmundsson, G. H. (2021). A new approach to inferring basal drag and ice rheology in ice streams, with applications to West Antarctic Ice Streams. Journal of Glaciology, 67(262), 229–242. https://doi.org/10.1017/jog.2020.95
+
+Rosier, S. H. R., Reese, R., Donges, J. F., De Rydt, J., Gudmundsson, G. H., & Winkelmann, R. (2021). The tipping points and early warning indicators for Pine Island Glacier, West Antarctica. The Cryosphere, 15(3), 1501–1516. https://doi.org/10.5194/tc-15-1501-2021
+
+Cornford, S. L., Seroussi, H., Asay-Davis, X. S., Gudmundsson, G. H., Arthern, R., Borstad, C., Christmann, J., Dias dos Santos, T., Feldmann, J., Goldberg, D., Hoffman, M. J., Humbert, A., Kleiner, T., Leguy, G., Lipscomb, W. H., Merino, N., Durand, G., Morlighem, M., Pollard, D., … Yu, H. (2020). Results of the third Marine Ice Sheet Model Intercomparison Project (MISMIP+). The Cryosphere, 14(7), 2283–2301. https://doi.org/10.5194/tc-14-2283-2020
+
+Hill, E. A., Gudmundsson, G. H., Carr, J. R., Stokes, C. R., & King, H. M. (2020). Twenty-first century response of Petermann Glacier, northwest Greenland to ice shelf loss. Journal of Glaciology, 67(261), 147–157. https://doi.org/10.1017/jog.2020.97
+
+Gudmundsson, G. H., Paolo, F. S., Adusumilli, S., & Fricker, H. A. (2019). Instantaneous Antarctic ice sheet mass loss driven by thinning ice shelves. Geophysical Research Letters, 46(23), 13903–13909. https://doi.org/10.1029/2019GL085027
+
+De Rydt, J., Gudmundsson, G. H., Nagler, T., & Wuite, J. (2019). Calving cycle of the Brunt Ice Shelf, Antarctica, driven by changes in ice shelf geometry. The Cryosphere, 13(10), 2771–2787. https://doi.org/10.5194/tc-13-2771-2019
+
+Reese, R., Winkelmann, R., & Gudmundsson, G. H. (2018). Grounding-line flux formula applied as a flux condition in numerical simulations fails for buttressed Antarctic ice streams. The Cryosphere, 12(10), 3229–3242. https://doi.org/10.5194/tc-12-3229-2018
+
+Minchew, B. M., Gudmundsson, G. H., Gardner, A. S., Paolo, F. S., & Fricker, H. A. (2018). Modeling the dynamic response of outlet glaciers to observed ice-shelf thinning in the Bellingshausen Sea Sector, West Antarctica. Journal of Glaciology, 64(244), 333–342. https://doi.org/10.1017/jog.2018.24
+
+Reese, R., Gudmundsson, G. H., Levermann, A., & Winkelmann, R. (2018). The far reach of ice-shelf thinning in Antarctica. Nature Climate Change, 8(1), 53–57. https://doi.org/10.1038/s41558-017-0020-x
+
+Royston, S., & Gudmundsson, G. H. (2016). Changes in ice-shelf buttressing following the collapse of Larsen A Ice Shelf, Antarctica, and the resulting impact on tributaries. Journal of Glaciology, 1–7. https://doi.org/10.1017/jog.2016.77
+
+De Rydt, J., Gudmundsson, G. H., Rott, H., & Bamber, J. L. (2015). Modeling the instantaneous response of glaciers after the collapse of the Larsen B Ice Shelf. Geophysical Research Letters, 42(13), 5355–5363. https://doi.org/10.1002/2015GL064355
+
+Favier, L., Durand, G., Cornford, S. L., Gudmundsson, G. H., Gagliardini, O., Gillet-Chaulet, F., Zwinger, T., Payne, A. J., & Le Brocq, a. M. (2014). Retreat of Pine Island Glacier controlled by marine ice-sheet instability. Nature Climate Change, 4(2), 117–121. https://doi.org/10.1038/nclimate2094
+
+Gudmundsson, G. H. (2013). Ice-shelf buttressing and the stability of marine ice sheets. The Cryosphere, 7(2), 647–655. https://doi.org/10.5194/tc-7-647-2013
+
+Gudmundsson, G. H., Krug, J., Durand, G., Favier, L., & Gagliardini, O. (2012). The stability of grounding lines on retrograde slopes. Cryosphere, 6(6), 1497–1505. https://doi.org/10.5194/tc-6-1497-2012
+
+
+
+
+
+
+
+
+
+
+
+
