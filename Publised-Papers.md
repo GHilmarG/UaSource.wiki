@@ -1,0 +1,1 @@
+Naughten, K. A., Holland, P. R., & De Rydt, J. (2023). Unavoidable future increase in West Antarctic ice-shelf melting over the twenty-first century. Nature Climate Change. https://doi.org/10.1038/s41558-023-01818-x
