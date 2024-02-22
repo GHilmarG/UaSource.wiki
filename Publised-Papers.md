@@ -6,6 +6,8 @@ Gudmundsson, G. H., Barnes, J. M., Goldberg, D. N., & Morlighem, M. (2023). Limi
 
 Hill, E. A., Urruty, B., Reese, R., Garbe, J., Gagliardini, O., Durand, G., Gillet-Chaulet, F., Gudmundsson, G. H., Winkelmann, R., Chekki, M., Chandler, D., & Langebroek, P. M. (2023). The stability of present-day Antarctic grounding lines – Part 1: No indication of marine ice sheet instability in the current geometry. The Cryosphere, 17(9), 3739–3759. https://doi.org/10.5194/tc-17-3739-2023
 
+Reese, R., Garbe, J., Hill, E. A., Urruty, B., Naughten, K. A., Gagliardini, O., Durand, G., Gillet-Chaulet, F., Gudmundsson, G. H., Chandler, D., Langebroek, P. M., & Winkelmann, R. (2023). The stability of present-day Antarctic grounding lines – Part 2: Onset of irreversible retreat of Amundsen Sea glaciers under current climate on centennial timescales cannot be excluded. The Cryosphere, 17(9), 3761–3783. https://doi.org/10.5194/tc-17-3761-2023
+
 Gerli, C., Rosier, S., & Gudmundsson, G. H. (2023). Activation of Existing Surface Crevasses Has Limited Impact on Grounding Line Flux of Antarctic Ice Streams. Geophysical Research Letters, 50(6). https://doi.org/10.1029/2022GL101687
 
 Schelpe, C. A. O., & Gudmundsson, G. H. (2023). Incorporating Horizontal Density Variations Into Large‐Scale Modeling of Ice Masses. Journal of Geophysical Research: Earth Surface, 128(2), 1–39. https://doi.org/10.1029/2022JF006744
