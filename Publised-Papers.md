@@ -13,6 +13,8 @@ Reese, R., Garbe, J., Hill, E. A., Urruty, B., Naughten, K. A., Gagliardini, O.,
 
 Gerli, C., Rosier, S., & Gudmundsson, G. H. (2023). Activation of Existing Surface Crevasses Has Limited Impact on Grounding Line Flux of Antarctic Ice Streams. Geophysical Research Letters, 50(6). https://doi.org/10.1029/2022GL101687
 
+Jordan, J. R., Miles, B. W. J., Gudmundsson, G. H., Jamieson, S. S. R., Jenkins, A., & Stokes, C. R. (2023). Increased warm water intrusions could cause mass loss in East Antarctica during the next 200 years. Nature Communications, 14(1), 1825. https://doi.org/10.1038/s41467-023-37553-2
+
 Schelpe, C. A. O., & Gudmundsson, G. H. (2023). Incorporating Horizontal Density Variations Into Large‐Scale Modeling of Ice Masses. Journal of Geophysical Research: Earth Surface, 128(2), 1–39. https://doi.org/10.1029/2022JF006744
 
 Barnes, J. M., & Gudmundsson, G. H. (2022). The predictive power of ice sheet models and the regional sensitivity of ice loss to basal sliding parameterisations: a case study of Pine Island and Thwaites glaciers, West Antarctica. The Cryosphere, 16(10), 4291–4304. https://doi.org/10.5194/tc-16-4291-2022
