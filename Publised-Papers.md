@@ -1,3 +1,5 @@
+Reed, B., Green, J. A. M., Jenkins, A., & Gudmundsson, G. H. (2023). Recent irreversible retreat phase of Pine Island Glacier. Nature Climate Change, 1–14. https://doi.org/10.1038/s41558-023-01887-y
+
 Naughten, K. A., Holland, P. R., & De Rydt, J. (2023). Unavoidable future increase in West Antarctic ice-shelf melting over the twenty-first century. Nature Climate Change. https://doi.org/10.1038/s41558-023-01818-x
 
 Gudmundsson, G. H., Barnes, J. M., Goldberg, D. N., & Morlighem, M. (2023). Limited Impact of Thwaites Ice Shelf on Future Ice Loss From Geophysical Research Letters. 1–11. https://doi.org/10.1029/2023GL102880
