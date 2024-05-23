@@ -1,7 +1,8 @@
+Reed, B., Green, J. A. M., Jenkins, A., & Gudmundsson, G. H. (2024). Recent irreversible retreat phase of Pine Island Glacier. Nature Climate Change, 14(1), 75–81. https://doi.org/10.1038/s41558-023-01887-y
+
 
 Sun, S., & Gudmundsson, G. H. (2023). The speedup of Pine Island Ice Shelf between 2017 and 2020: revaluating the importance of ice damage. Journal of Glaciology, 1–9. https://doi.org/10.1017/jog.2023.76
 
-Reed, B., Green, J. A. M., Jenkins, A., & Gudmundsson, G. H. (2023). Recent irreversible retreat phase of Pine Island Glacier. Nature Climate Change, 1–14. https://doi.org/10.1038/s41558-023-01887-y
 
 Naughten, K. A., Holland, P. R., & De Rydt, J. (2023). Unavoidable future increase in West Antarctic ice-shelf melting over the twenty-first century. Nature Climate Change. https://doi.org/10.1038/s41558-023-01818-x
 
