@@ -27,7 +27,7 @@ Inversion for model parameters is done using the adjoint method. Both Bayesian a
 
 Ice-thickness positivity is enforced using the active set-method. 
 
-Forward time integration can be done in a fully coupled manner, and the resulting non-linear system is solved using the Newton-Raphson method. 
+By default torward time integration is done in a fully coupled manner with respect to both velocities and ice thickness, and the resulting non-linear system is solved simultaneously with respect to velocities and ice thickness using the Newton-Raphson method. 
 
 A technical manual, the [Úa Compendium](https://github.com/GHilmarG/UaSource/blob/master/UaCompendium.pdf), provides a description of various mathematical and technical aspects of the model.  
 
@@ -75,7 +75,7 @@ If in addition to 'mesh2d' you also want to use the external mesh generator `gms
  
  ## Running Úa
 
-You run Ua from the Matlab command line by writing:
+You run Úa from the Matlab command line by writing:
 
 Ua [Ret]
 
