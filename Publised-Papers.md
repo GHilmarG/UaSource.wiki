@@ -1,5 +1,9 @@
-Reed, B., Green, J. A. M., Jenkins, A., & Gudmundsson, G. H. (2024). Recent irreversible retreat phase of Pine Island Glacier. Nature Climate Change, 14(1), 75–81. https://doi.org/10.1038/s41558-023-01887-y
 
+Carr, J. R., Hill, E. A., & Gudmundsson, G. H. (2024). Sensitivity to forecast surface mass balance outweighs sensitivity to basal sliding descriptions for 21st century mass loss from three major Greenland outlet glaciers. Cryosphere, 18(6), 2719–2737. https://doi.org/10.5194/tc-18-2719-2024
+
+Gerli, C., Rosier, S., Gudmundsson, G. H., & Sun, S. (2024). Weak relationship between remotely detected crevasses and inferred ice rheological parameters on Antarctic ice shelves. Cryosphere, 18(6), 2677–2689. https://doi.org/10.5194/tc-18-2677-2024
+
+Reed, B., Green, J. A. M., Jenkins, A., & Gudmundsson, G. H. (2024). Recent irreversible retreat phase of Pine Island Glacier. Nature Climate Change, 14(1), 75–81. https://doi.org/10.1038/s41558-023-01887-y
 
 Sun, S., & Gudmundsson, G. H. (2023). The speedup of Pine Island Ice Shelf between 2017 and 2020: revaluating the importance of ice damage. Journal of Glaciology, 1–9. https://doi.org/10.1017/jog.2023.76
 
