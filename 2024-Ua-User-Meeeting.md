@@ -40,9 +40,9 @@ See also the wikipage: <https://github.com/GHilmarG/UaSource/wiki>
 |                     | Calibrated modelling of Thwaites Glacier                | Sebastian Rosier      |
 |                     | Ice+Ocean adventures                                    | Jan De Rydt           |
 |                     | Ice+Ocean Flichner Ronne                                | Ronja Reese           |
-|15:00-17:00, Tuesday | Work on own modellign projects                          |                       |
+|15:00-17:00, Tuesday | Work on own modelling projects                          |                       |
 |09:00-10:00, Wednesday  | Mesh generation, refinment, deactivation              | Hilmar      |
-|10:00-12:00 Wednesday   | User success Stories                                  |                  |
+|10:00-12:00 Wednesday   | User success stories                                  |                  |
 |                        | Calving: Thwaites                                     | Jowan Barnes    |
 |                        | Cliff failure                                         | Sainan Sun      |
 |                        | Calving: Crane Galcier                                |  Richard Parson | 
