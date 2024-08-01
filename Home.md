@@ -34,8 +34,11 @@ A technical manual, the [Úa Compendium](https://github.com/GHilmarG/UaSource/bl
 
 ## Installing Úa
  
-The code is written in Matlab and to run the model you need a Matlab installation.
-No special toolboxes are required, however, some optional features can only be used with toolboxes such as the Optimisation and the Machine Learning toolboxes. 
+The code is written in Matlab and to run the model you need a Matlab installation. Generally users should also install the following Matlab toolboxes:
+
+* Statistics and Machine Learning Toolbox
+* Optimization Toolbox
+* Parallel Computing Toolbox
 
 Installing Úa is as simple as copying the source files into a folder and then adding that folder, and its sub-folders, to the Matlab path.
 
