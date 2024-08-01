@@ -37,20 +37,20 @@ See also the wikipage: <https://github.com/GHilmarG/UaSource/wiki>
 |10:00-11:00, Tuesday | Calving: Level-set method      | Hilmar      |
 |11:00-12:00, Tuesday | Inverse methods                | Hilmar      |
 |13:00-15:00, Tuesday | Work on own modelling projects                          |                       |
-|15:00-17:00, Tuesday | User success stories           |             |
+|15:00-17:00, Tuesday | **User success stories:**           |             |
 |                     | Calibrated modelling of Thwaites Glacier                | Sebastian Rosier      |
 |                     | Ice+Ocean adventures                                    | Jan De Rydt           |
 |                     | Ice+Ocean Filchner Ronne                                | Ronja Reese           |
 |                     | Filchner Ronne: deviatoric stresses and the value of n              | Cristina Gerli       |
 |09:00-10:00, Wednesday  | Mesh generation, refinment, deactivation              | Hilmar      |
-|10:00-12:00 Wednesday   | User success stories                                  |                  |
+|10:00-12:00 Wednesday   | **User success stories:**                                  |                  |
 |                        | Calving: Thwaites                                     | Jowan Barnes    |
 |                        | Cliff failure                                         | Sainan Sun      |
 |                        | Calving: Crane Galcier                                |  Richard Parson | 
 | 13:00-17:00 Wednesday  | Work on own modelling projects                        |                  |
 |09:00- 10:00, Thursday  | Thickness contraints, solution algorithm              |  Hilmar          |
 |10:00 - 10:30, Thursday | Parallel options                                      | Hilmar           |
-|10:30 - 12:00, Thursday | User success stories                                  |                   |
+|10:30 - 12:00, Thursday | **User success stories:**                                  |                   |
 |                        | Reducing transients                                   | Brad Reed       |
 |                        | Greenland, initial thoughts                           | Emily Hill      |
 |                        | Greenland: ice+ocean                                  | Jo Zanker       |
