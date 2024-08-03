@@ -76,8 +76,10 @@ Note: Úa uses the mesh generator 'mesh2d' and no further steps are required if 
 ##  External mesh generator
 If in addition to 'mesh2d' you also want to use the external mesh generator `gmsh' then define the Matlab environmental variable 'GmshHomeDirectory' as:
  
-    setenv('GmshHomeDirectory','MyDrive/Ua/Source/gmsh-4.11.1-Windows')
+    setenv('GmshHomeDirectory','MyDrive/Ua/Source/gmsh-4.13.1-Windows')
  
+Again, most users do NOT use gmsh, but use mesh2d instead. 
+
  ## Running Úa
 
 You run Úa from the Matlab command line by writing:
