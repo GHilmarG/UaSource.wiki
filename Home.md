@@ -42,17 +42,26 @@ The code is written in Matlab and to run the model you need a Matlab installatio
 
 Installing Úa is as simple as copying the source files into a folder and then adding that folder, and its sub-folders, to the Matlab path.
 
-You can, for example, do this from the Matlab command line as:
+There are many different ways of copying/cloning a repository from GitHub. You can for example download it as zip file.    
+While not strictly necessary, it is presumably best to have git installed locally. You can install git from:
+ 
+     https://git-scm.com/downloads
+
+You can the write on the git command line:
+
+     git clone https://github.com/GHilmarG/UaSource.git
+
+To add the Ua source folder to the MATLAB path, from the command line enter:
 
      addpath(genpath('MyUaSourceFileFolder'))
  
 So for example if you have cloned the source directory from github into a local folder on your own computer with the name:
 
-     C:\Users\Hilmar\Ua\UaSource
+     C:\Users\Me\Ua\UaSource
 
 then add that folder to the matlab path as:
 
-     addpath(genpath('C:\Users\Hilmar\Ua\UaSource')
+     addpath(genpath('C:\Users\Me\Ua\UaSource')
 
 
 You can quickly test if everything is OK by going into the UaSource directory and at the matlab command line do:
@@ -62,14 +71,7 @@ You can quickly test if everything is OK by going into the UaSource directory an
 
 Note: Úa uses the mesh generator 'mesh2d' and no further steps are required if you just want to use that mesh generator.
 
-There are many different ways of copying/cloning a repository from GitHub. You can for example download it as zip file.    
-While not strictly necessary, it is presumably best to have git installed locally. You can install git from:
- 
-     https://git-scm.com/downloads
 
-You can the write on the git command line:
-
-     git clone https://github.com/GHilmarG/UaSource.git
 
 ##  External mesh generator
 If in addition to 'mesh2d' you also want to use the external mesh generator `gmsh' then define the Matlab environmental variable 'GmshHomeDirectory' as:
