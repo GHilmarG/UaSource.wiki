@@ -12,7 +12,7 @@ You are encouraged to think about developing your own project during the week. W
 
 Feel free to contact us during the week and in-between lectures.
 
-To run Úa you need to have MATLAB installed on your computer/laptop. For external visitors, it is presumably best to bring a laptop with a working matlab installation.  You will need a recent version of Matlab.
+To run Úa you need to have MATLAB installed on your computer/laptop. For external visitors, it is presumably best to bring a laptop with a working matlab installation.  You will need a recent version of Matlab such as MATLAB2023a or later. 
 
 You can download Úa from <https://github.com/GHilmarG/UaSource>
 
