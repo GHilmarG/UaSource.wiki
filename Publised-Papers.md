@@ -1,3 +1,4 @@
+Cheng, G., Morlighem, M., & Gudmundsson, G. H. (2024). Numerical stabilization methods for level-set-based ice front migration. Geoscientific Model Development, 17(16), 6227–6247. https://doi.org/doi.org/10.5194/gmd-17-6227-2024
 
 Carr, J. R., Hill, E. A., & Gudmundsson, G. H. (2024). Sensitivity to forecast surface mass balance outweighs sensitivity to basal sliding descriptions for 21st century mass loss from three major Greenland outlet glaciers. Cryosphere, 18(6), 2719–2737. https://doi.org/10.5194/tc-18-2719-2024
 
