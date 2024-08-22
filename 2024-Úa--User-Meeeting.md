@@ -39,7 +39,7 @@ See also the wikipage: <https://github.com/GHilmarG/UaSource/wiki>
 |13:00-15:00, Tuesday | Work on own modelling projects                          |                       |
 |15:00-17:00, Tuesday | **User success stories:**           |             |
 |                     | Calibrated modelling of Thwaites Glacier                | Sebastian Rosier      |
-|                     | Ice+Ocean adventures                                    | Jan De Rydt           |
+|                     | Ensable parameter estimation                                    | Jan De Rydt           |
 |                     | Ice+Ocean Filchner Ronne                                | Ronja Reese           |
 |                     | Filchner Ronne: deviatoric stresses and the value of n              | Cristina Gerli       |
 |09:00-10:00, Wednesday  | Mesh generation, refinment, deactivation              | Hilmar      |
