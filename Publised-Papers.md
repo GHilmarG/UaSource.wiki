@@ -1,3 +1,6 @@
+
+Morlighem, M., Goldberg, D., Barnes, J. M., Bassis, J. N., Benn, D. I., Crawford, A. J., Gudmundsson, G. H., & Seroussi, H. (2024). The West Antarctic Ice Sheet may not be vulnerable to marine ice cliff instability during the 21st century. Science Advances, 10(34), 1–6. https://doi.org/10.1126/sciadv.ado7794
+
 Cheng, G., Morlighem, M., & Gudmundsson, G. H. (2024). Numerical stabilization methods for level-set-based ice front migration. Geoscientific Model Development, 17(16), 6227–6247. https://doi.org/10.5194/gmd-17-6227-2024
 
 Carr, J. R., Hill, E. A., & Gudmundsson, G. H. (2024). Sensitivity to forecast surface mass balance outweighs sensitivity to basal sliding descriptions for 21st century mass loss from three major Greenland outlet glaciers. Cryosphere, 18(6), 2719–2737. https://doi.org/10.5194/tc-18-2719-2024
