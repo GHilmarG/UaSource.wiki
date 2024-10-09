@@ -1,3 +1,6 @@
+
+Reed, B., Green, J. A. M., Jenkins, A., &#38; Gudmundsson, G. H. (2024). Melt sensitivity of irreversible retreat of Pine Island Glacier. The Cryosphere, 18 (10), 4567–4587. https://doi.org/10.5194/tc-18-4567-2024
+
 Hill, E. A., Gudmundsson, G. H., & Chandler, D. M. (2024). Ocean warming as a trigger for irreversible retreat of the Antarctic ice sheet. Nature Climate Change. https://doi.org/10.1038/s41558-024-02134-8
 
 Morlighem, M., Goldberg, D., Barnes, J. M., Bassis, J. N., Benn, D. I., Crawford, A. J., Gudmundsson, G. H., & Seroussi, H. (2024). The West Antarctic Ice Sheet may not be vulnerable to marine ice cliff instability during the 21st century. Science Advances, 10(34), 1–6. https://doi.org/10.1126/sciadv.ado7794
