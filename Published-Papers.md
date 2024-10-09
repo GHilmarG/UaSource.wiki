@@ -7,6 +7,8 @@ Morlighem, M., Goldberg, D., Barnes, J. M., Bassis, J. N., Benn, D. I., Crawford
 
 Cheng, G., Morlighem, M., & Gudmundsson, G. H. (2024). Numerical stabilization methods for level-set-based ice front migration. Geoscientific Model Development, 17(16), 6227–6247. https://doi.org/10.5194/gmd-17-6227-2024
 
+De Rydt, J., & Naughten, K. (2024). Geometric amplification and suppression of ice-shelf basal melt in West Antarctica. The Cryosphere, 18(4), 1863–1888. https://doi.org/10.5194/tc-18-1863-2024
+
 Carr, J. R., Hill, E. A., & Gudmundsson, G. H. (2024). Sensitivity to forecast surface mass balance outweighs sensitivity to basal sliding descriptions for 21st century mass loss from three major Greenland outlet glaciers. Cryosphere, 18(6), 2719–2737. https://doi.org/10.5194/tc-18-2719-2024
 
 Gerli, C., Rosier, S., Gudmundsson, G. H., & Sun, S. (2024). Weak relationship between remotely detected crevasses and inferred ice rheological parameters on Antarctic ice shelves. Cryosphere, 18(6), 2677–2689. https://doi.org/10.5194/tc-18-2677-2024
