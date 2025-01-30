@@ -10,8 +10,10 @@
 
 A week-long international user meeting and workshop is held annually. Next meeting is sceduled for 12-15 August, 2025. see: https://www.igsoc.org/event/the-annual-international-ua-user-meeting-2024
 
+![image](https://github.com/user-attachments/assets/29048ec4-7038-46cc-8f56-90e2853257e2)
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.11394406.svg)](https://doi.org/10.5281/zenodo.11394406)
 
-[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.3706624.svg)](https://doi.org/10.5281/zenodo.3706624)
+
 
 Examples of simulations using this code can be found in our [YouTube channel](https://www.youtube.com/channel/UCO8NHJqmgg_bwJx0xKJDwcA).
 
