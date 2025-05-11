@@ -15,9 +15,13 @@ To run Úa you will need a MATLAB licence. We recomend that participants, if pos
 
 ***
 
-Participants: 
+| Participants       |   Institute                          |
+|--------------------|--------------------------------------|
+| Katherine Turner   | British Antarctic Survey, UK         |
+| Yide Chien         | Wuhan Unversity, China               |
+| Chenton Zhang      | Shanghai Jiao Tong University, China |
+| Ken Kondo          | Nagoya University, Japan             |
 
-> Katherine Turner               BAS
 
 
 
