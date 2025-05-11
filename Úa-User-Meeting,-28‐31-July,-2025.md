@@ -12,6 +12,21 @@ To register for the meeting write to hilmar.gudmundsson@northumbria.ac.uk
 
 To run Úa you will need a MATLAB licence. We recomend that participants, if possible, bring with them their own laptop with MATLAB installed.  
 
-Hilmar Gudmundsson
+
+***
+
+Participants: 
+
+> Katherine Turner               BAS
+
+
+
+
+
+
+
+
+
+
 
 
