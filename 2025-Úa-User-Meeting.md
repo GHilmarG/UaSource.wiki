@@ -22,7 +22,7 @@ To run Úa you will need a MATLAB licence. We recomend that participants, if pos
 | Chenton Zhang      | Shanghai Jiao Tong University, China |
 | Ken Kondo          | Nagoya University, Japan             |
 | Deborah Rhee       | Oxford University, UK                |
-
+| Katherine Deakin   | Duham University, UK                 | 
 
 
 
