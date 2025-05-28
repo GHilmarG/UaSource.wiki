@@ -22,15 +22,15 @@ To run Úa you will need a MATLAB licence. We recomend that participants, if pos
 | Chenton Zhang      | Shanghai Jiao Tong University, China |
 | Ken Kondo          | Nagoya University, Japan             |
 | Deborah Rhee       | Oxford University, UK                |
-| Katherine Deakin   | Duham University, UK                 | 
+| Katherine Deakin   | Durham University, UK                | 
 | Majbritt Eckert    | University of Copenhagen, Denmark    |
 | Emily Hill         | Northumbria University, UK           |
 | Richard Parsons    | Northumbria University, UK           |
 | Jowan Barnes       | Northumbria University, UK           |
 | Dough  Benn        | University of St Andrews, UK         |
-| Brad Reed          | Northumbria University, UK        |
-| Sainan Sun         | Northumbria University, UK        |
-| Jan De Rydt        | Norhtumbria University, UK        |
+| Brad Reed          | Northumbria University, UK           |
+| Sainan Sun         | Northumbria University, UK           |
+| Jan De Rydt        | Norhtumbria University, UK           |
 
 
 
