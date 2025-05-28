@@ -28,9 +28,9 @@ To run Úa you will need a MATLAB licence. We recomend that participants, if pos
 | Richard Parsons    | Northumbria University, UK           |
 | Jowan Barnes       | Northumbria University, UK           |
 | Dough  Benn        | University of St Andrews, UK         |
-| Brad Reed          | University of Northumbria, UK        |
-| Sainan Sun         | University of Northumbria, UK        |
-| Jan De Rydt        | University of Norhtumbria, UK        |
+| Brad Reed          | Northumbria University, UK        |
+| Sainan Sun         | Northumbria University, UK        |
+| Jan De Rydt        | Norhtumbria University, UK        |
 
 
 
