@@ -31,7 +31,7 @@ To run Úa you will need a MATLAB licence. We recomend that participants, if pos
 | Brad Reed          | Northumbria University, UK           |
 | Sainan Sun         | Northumbria University, UK           |
 | Jan De Rydt        | Northumbria University, UK           |
-
+| Rosie Archer       | Northumbria University, UK           | 
 
 
 
