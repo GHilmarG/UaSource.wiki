@@ -6,6 +6,8 @@ The meeting is in-person only. There is no course fee, and the meeting is suitab
 
 Exact schedule will be sent close to the meeting, but as in previous years, we expect first two mornings sessions to be primarily aimed and new users, and the following morning sessions mainly to involve presentations of ‘user success stories’.
 
+There is a social event (barbecue if weather allows) on Thursday evening, 31st July.
+
 [See also info on the IGS web pages.](https://www.igsoc.org/event/the-10th-annual-international-ua-user-meeting-2025)
 
 To register for the meeting write to hilmar.gudmundsson@northumbria.ac.uk
@@ -33,6 +35,8 @@ To run Úa you will need a MATLAB licence. We recomend that participants, if pos
 | Jan De Rydt        | Northumbria University, UK           |
 | Rosie Archer       | Northumbria University, UK           | 
 | Jo Zanker          | Northumbria University, UK           |
+| Chunxia Zhou       | Chinese Antarctic Center of Surveying and Mapping, Wuhan University|
+| Jinchun He         | Chinese Antarctic Center of Surveying and Mapping, Wuhan University|
 
 
 
