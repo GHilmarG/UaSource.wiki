@@ -37,6 +37,7 @@ To run Úa you will need a MATLAB licence. We recomend that participants, if pos
 | Jo Zanker          | Northumbria University, UK           |
 | Chunxia Zhou       | Chinese Antarctic Center of Surveying and Mapping, Wuhan University|
 | Jinchun He         | Chinese Antarctic Center of Surveying and Mapping, Wuhan University|
+| Isabelle Wicks     | Northumbria University |
 
 
 
