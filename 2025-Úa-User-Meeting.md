@@ -36,11 +36,11 @@ Draft program (subject to changes)
 |10:00-11:00, Tuesday | Calving: Level-set method      | Hilmar      |
 |11:00-12:00, Tuesday | Inverse methods                | Hilmar      |
 |13:00-15:00, Tuesday | Work on own modelling projects                          |                       |
-|15:00-17:00, Tuesday | **User success stories:**           |             |
+|15:00-17:00, Tuesday | **User success stories:**                               |                       |
 |                     | Calibrated modelling of Thwaites Glacier                | Sebastian Rosier      |
-|                     | Ensable parameter estimation                            | Jan De Rydt           |
+|                     | Crane glacier (calving)                                 | Richard Parsons       |
 |                     | Greenland Ice Sheet modelling                           | Emily Hill           |
-|                     | Greenland Outlet Glacier                                | Jowan Barnes       |
+|                     | Greenland Outlet Glacier (calving)                      | Jowan Barnes       |
 |09:00-10:00, Wednesday  | Mesh generation, refinment, deactivation              | Brad Reed      |
 |10:00-12:00 Wednesday   | **User success stories:**                             |                  |
 |                        | Calving: Thwaites                                     | Jowan Barnes    |
