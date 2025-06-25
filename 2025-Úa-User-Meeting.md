@@ -41,7 +41,7 @@ Draft program (subject to changes)
 |                     | Crane glacier (calving)                                 | Richard Parsons       |
 |                     | Greenland Ice Sheet modelling                           | Emily Hill           |
 |                     | Greenland Outlet Glacier (calving)                      | Jowan Barnes       |
-|09:00-10:00, Wednesday  | Mesh generation, refinment, deactivation              | Brad Reed      |
+|09:00-10:00, Wednesday  | ?                                                    |  ?     |
 |10:00-12:00 Wednesday   | **User success stories:**                             |                  |
 |                        |  Ice+Ocean coupled runs of ASE                        | Brad Reed    |
 |                        | ASE, cliff failure or not?                            |   Sainan Sun      |
