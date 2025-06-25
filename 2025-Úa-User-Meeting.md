@@ -38,11 +38,11 @@ Draft program (subject to changes)
 |13:00-15:00, Tuesday | Work on own modelling projects                          |                       |
 |15:00-17:00, Tuesday | **User success stories:**           |             |
 |                     | Calibrated modelling of Thwaites Glacier                | Sebastian Rosier      |
-|                     | Ensable parameter estimation                                    | Jan De Rydt           |
-|                     | Ice+Ocean Filchner Ronne                                | Ronja Reese           |
-|                     | Filchner Ronne: deviatoric stresses and the value of n              | Cristina Gerli       |
-|09:00-10:00, Wednesday  | Mesh generation, refinment, deactivation              | Hilmar      |
-|10:00-12:00 Wednesday   | **User success stories:**                                  |                  |
+|                     | Ensable parameter estimation                            | Jan De Rydt           |
+|                     | Greenland Ice Sheet modelling                           | Emily Hill           |
+|                     | Greenland Outlet Glacier                                | Jowan Barnes       |
+|09:00-10:00, Wednesday  | Mesh generation, refinment, deactivation              | Brad Reed      |
+|10:00-12:00 Wednesday   | **User success stories:**                             |                  |
 |                        | Calving: Thwaites                                     | Jowan Barnes    |
 |                        | Cliff failure                                         | Sainan Sun      |
 |                        | Calving: Crane Galcier                                |  Richard Parson | 
