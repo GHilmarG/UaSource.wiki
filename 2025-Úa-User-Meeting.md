@@ -34,7 +34,7 @@ Draft program (subject to changes)
 |13:00-16:00, Monday  | Úa examples for new users      | Hilmar      |    
 |09:00-10:00, Tuesday | The finite-element method      | Hilmar      |
 |10:00-11:00, Tuesday | Calving: Level-set method      | Hilmar      |
-|11:00-12:00, Tuesday | Inverse methods                | Hilmar      |
+|11:00-12:00, Tuesday | Mesh generation (deactivation, refinement)     | Brad Reed    |
 |13:00-15:00, Tuesday | Work on own modelling projects                          |                       |
 |15:00-17:00, Tuesday | **User success stories:**                               |                       |
 |                     | Calibrated modelling of Thwaites Glacier                | Sebastian Rosier      |
@@ -50,8 +50,8 @@ Draft program (subject to changes)
 |09:00- 10:00, Thursday  | Thickness contraints, solution algorithm              |  Hilmar          |
 |10:00 - 10:30, Thursday | Parallel options                                      | Hilmar           |
 |10:30 - 12:00, Thursday | **User success stories:**                             |                   |
-|                        | ?                                                     | ?       |
-|                        | ?                           | ?      |
+|                        | Greenland: Inversions                                  | Majbritt       |
+|                        | ?                                                      | ?      |
 |                        | Greenland: ice+ocean                                  | Jo Zanker       |
 |13:00-16:00, Thursday   | work on own modelling projects                        |                 |
 | 16:00 -                | Social event                                          |                 |
