@@ -43,22 +43,19 @@ Draft program (subject to changes)
 |                     | Greenland Outlet Glacier (calving)                      | Jowan Barnes       |
 |09:00-10:00, Wednesday  | Mesh generation, refinment, deactivation              | Brad Reed      |
 |10:00-12:00 Wednesday   | **User success stories:**                             |                  |
-|                        | Calving: Thwaites                                     | Jowan Barnes    |
-|                        | Cliff failure                                         | Sainan Sun      |
-|                        | Calving: Crane Galcier                                |  Richard Parson | 
+|                        |  ?                                  | Jowan Barnes    |
+|                        | ASE, cliff failure or not?                            |    ?      |
+|                        | Ice model parameter optimisation using diagnostic runs | Jan De Rydt | 
 | 13:00-17:00 Wednesday  | Work on own modelling projects                        |                  |
 |09:00- 10:00, Thursday  | Thickness contraints, solution algorithm              |  Hilmar          |
 |10:00 - 10:30, Thursday | Parallel options                                      | Hilmar           |
-|10:30 - 12:00, Thursday | **User success stories:**                                  |                   |
-|                        | Reducing transients                                   | Brad Reed       |
-|                        | Greenland, initial thoughts                           | Emily Hill      |
+|10:30 - 12:00, Thursday | **User success stories:**                             |                   |
+|                        | ?                                                     | ?       |
+|                        | ?                           | ?      |
 |                        | Greenland: ice+ocean                                  | Jo Zanker       |
-|13:00-17:00, Thursday   | work on own modelling projects                        |                 |
+|13:00-16:00, Thursday   | work on own modelling projects                        |                 |
+| 16:00 -                | Social event                                          |                 |
 -----------------------------------------------------------------------------------------------------
-
-
-
-
 
 
 
