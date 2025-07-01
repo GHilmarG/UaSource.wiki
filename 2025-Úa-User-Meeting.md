@@ -85,7 +85,7 @@ Draft program (subject to changes)
 | Chunxia Zhou       | Chinese Antarctic Center of Surveying and Mapping, Wuhan University|
 | Jinchun He         | Chinese Antarctic Center of Surveying and Mapping, Wuhan University|
 | Isabelle Wicks     | Northumbria University |
-| Vibha Gaddi        | Newcastle University   |               [//]: <> (This is also a comment.)
+| Vibha Gaddi        | Newcastle University   |               [//]: <> (V.Gaddi2@newcastle.ac.uk)
 
 
 
