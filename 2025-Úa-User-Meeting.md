@@ -12,7 +12,7 @@ There is a social event (barbecue if weather allows) on Thursday evening, 31st J
 
 To register for the meeting write to hilmar.gudmundsson@northumbria.ac.uk
 
-To run Úa you will need a MATLAB licence. We recomend that participants, if possible, bring with them their own laptop with MATLAB installed.  
+**To run Úa you will need a MATLAB licence. We recomend that participants, if possible, bring with them their own laptop with MATLAB installed. ** 
 
 
 **Úa Instruction Videos**: [Instruction Videos](https://livenorthumbriaac-my.sharepoint.com/:f:/g/personal/hilmar_gudmundsson_northumbria_ac_uk/EjeMBaDznHJJsruaO-YzBSMBrmmVDNIYU0z6xXp-Wqr5vQ?e=07v5nn)
