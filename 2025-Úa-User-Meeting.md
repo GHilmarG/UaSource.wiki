@@ -2,6 +2,10 @@
 
 The 10th international Úa User Meeting meeting will be held from 28-31 July, 2025.
 
+The meeting takes place in the Ellison Building, Northumbria University, Newcastle University, NE1 8ST,
+https://maps.app.goo.gl/36JzJkL7Uyd3VAHt7
+
+
 The meeting is in-person only. There is no course fee, and the meeting is suitable for both new and experienced users.
 
 Exact schedule will be sent close to the meeting, but as in previous years, we expect first two mornings sessions to be primarily aimed and new users, and the following morning sessions mainly to involve presentations of ‘user success stories’.
