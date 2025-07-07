@@ -5,10 +5,10 @@ The 10th international Úa User Meeting meeting will be held from 28-31 July, 20
 The meeting takes place in the Ellison Building, Northumbria University, Newcastle University, NE1 8ST,
 https://maps.app.goo.gl/36JzJkL7Uyd3VAHt7
 
+The meeting is in-person only. There is no course fee, and the meeting is suitable for both new and experienced users. Participants are expected
+to take care of their own travel and hotel arrangments.
 
-The meeting is in-person only. There is no course fee, and the meeting is suitable for both new and experienced users.
-
-Exact schedule will be sent close to the meeting, but as in previous years, we expect first two mornings sessions to be primarily aimed and new users, and the following morning sessions mainly to involve presentations of ‘user success stories’.
+A draft schedule is provided below, and as in previous years, we expect first two mornings sessions to be primarily aimed and new users, and the following morning sessions mainly to involve presentations of ‘user success stories’.
 
 There is a social event (barbecue if weather allows) on Thursday evening, 31st July.
 
@@ -17,7 +17,6 @@ There is a social event (barbecue if weather allows) on Thursday evening, 31st J
 To register for the meeting write to hilmar.gudmundsson@northumbria.ac.uk
 
 **To run Úa you will need a MATLAB licence. We recomend that participants, if possible, bring with them their own laptop with MATLAB installed.**
-
 
 **Úa Instruction Videos**: [Instruction Videos](https://livenorthumbriaac-my.sharepoint.com/:f:/g/personal/hilmar_gudmundsson_northumbria_ac_uk/EjeMBaDznHJJsruaO-YzBSMBrmmVDNIYU0z6xXp-Wqr5vQ?e=07v5nn)
 
