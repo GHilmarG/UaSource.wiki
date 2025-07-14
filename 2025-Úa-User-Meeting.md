@@ -85,10 +85,10 @@ Draft program (subject to changes)
 | Jan De Rydt        | Northumbria University, UK           |
 | Rosie Archer       | Northumbria University, UK           | 
 | Jo Zanker          | Northumbria University, UK           |
-| Chunxia Zhou       | Chinese Antarctic Center of Surveying and Mapping, Wuhan University|
-| Jinchun He         | Chinese Antarctic Center of Surveying and Mapping, Wuhan University|
+| Chunxia Zhou       | Chinese Antarctic Center of Surveying and Mapping, Wuhan University|     [//]: <>  (zhoucx@whu.edu.cn)
+| Jinchun He         | Chinese Antarctic Center of Surveying and Mapping, Wuhan University|     [//]: <>  (taoismnature@hust.edu.cn)
 | Isabelle Wicks     | Northumbria University |
-| Vibha Gaddi        | Newcastle University   |               [//]: <> (V.Gaddi2@newcastle.ac.uk)
+| Vibha Gaddi        | Newcastle University   |                                                 [//]: <>  (V.Gaddi2@newcastle.ac.uk)
 
 
 
