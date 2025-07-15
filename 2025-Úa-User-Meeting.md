@@ -5,6 +5,8 @@ The 10th international Úa User Meeting meeting will be held from 28-31 July, 20
 The meeting takes place in the Ellison Building, Northumbria University, Newcastle University, NE1 8ST,
 https://maps.app.goo.gl/36JzJkL7Uyd3VAHt7
 
+We will be using Room ELA003 which is in on the ground floor of the Ellison Building.
+
 The meeting is in-person only. There is no course fee, and the meeting is suitable for both new and experienced users. Participants are expected
 to take care of their own travel and hotel arrangments.
 
@@ -32,12 +34,11 @@ Draft program (subject to changes)
 | Date and time          | Topic                          | Deliverd by |
 |------------------------|--------------------------------|-------------|
 |10:00-10:30, Monday  | Introduction/Program           | Hilmar      |
-|10:30-11:00, Monday  | New features                   | Hilmar      |
-|11:00-12:00, Monday  | Úa beginner's survival guide   | Hilmar      |
+|10:00-12:00, Monday  | Úa beginner's survival guide   | Hilmar      |
 |13:00-16:00, Monday  | Úa examples for new users      | Hilmar      |    
 |09:00-10:00, Tuesday | The finite-element method      | Hilmar      |
-|10:00-11:00, Tuesday | Calving: Level-set method      | Hilmar      |
-|11:00-12:00, Tuesday | Mesh generation (deactivation, refinement)     | Brad Reed    |
+|10:00-11:00, Tuesday | Mesh generation (deactivation, refinement)     | Brad Reed    |
+|11:00-12:00, Monday  | New features                   | Hilmar      |
 |13:00-15:00, Tuesday | Work on own modelling projects                          |                       |
 |15:00-17:00, Tuesday | **User success stories:**                               |                       |
 |                     | Calibrated modelling of Thwaites Glacier                | Sebastian Rosier      |
