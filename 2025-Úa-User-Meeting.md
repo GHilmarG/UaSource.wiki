@@ -38,7 +38,7 @@ Draft program (subject to changes)
 |13:00-16:00, Monday  | Úa examples for new users      | Hilmar      |    
 |09:00-10:00, Tuesday | The finite-element method      | Hilmar      |
 |10:00-11:00, Tuesday | Mesh generation (deactivation, refinement)     | Brad Reed    |
-|11:00-12:00, Monday  | New features                   | Hilmar      |
+|11:00-12:00, Tuesday | New and recent features, and future plans                   | Hilmar      |
 |13:00-15:00, Tuesday | Work on own modelling projects                          |                       |
 |15:00-17:00, Tuesday | **User success stories:**                               |                       |
 |                     | Calibrated modelling of Thwaites Glacier                | Sebastian Rosier      |
