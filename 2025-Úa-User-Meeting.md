@@ -5,7 +5,7 @@ The 10th international Úa User Meeting meeting will be held from 28-31 July, 20
 The meeting takes place in the Ellison Building, Northumbria University, Newcastle University, NE1 8ST,
 https://maps.app.goo.gl/36JzJkL7Uyd3VAHt7
 
-We will be using Room ELA003 which is in on the ground floor of the Ellison Building.
+We will be using Room ELA003 which is on the ground floor of the Ellison Building.
 
 If you arrive before 10am on Monday, try to find the **HUB **area in the Ellison Building which is on second floor in the B-wing. 
 It is an open space for study and a good place to meet.
