@@ -34,7 +34,7 @@ To register for the meeting write to hilmar.gudmundsson@northumbria.ac.uk
 
 Draft program (subject to changes)
 
-| Date and time          | Topic                          | Deliverd by |
+| Date and time          | Topic                          | Speaker |
 |------------------------|--------------------------------|-------------|
 |10:00-10:30, Monday  | Introduction/Program           | Hilmar      |
 |10:00-12:00, Monday  | Úa beginner's survival guide   | Hilmar      |
