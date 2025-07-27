@@ -7,7 +7,7 @@ https://maps.app.goo.gl/36JzJkL7Uyd3VAHt7
 
 We will be using Room ELA003 which is on the ground floor of the Ellison Building.
 
-If you arrive before 10am on Monday, try to find the **HUB** area in the Ellison Building which is on second floor in the B-wing. 
+If you arrive before 10am on Monday, try to find the **HUB** area in the Ellison Building which is on second floor of the B-wing. 
 It is an open space for study and a good place to meet.
 
 The meeting is in-person only. There is no course fee, and the meeting is suitable for both new and experienced users. Participants are expected
