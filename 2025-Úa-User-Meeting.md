@@ -39,7 +39,7 @@ Draft program (subject to changes)
 |10:00-10:30, Monday  | Introduction/Program           | Hilmar      |
 |10:00-12:00, Monday  | Úa beginner's survival guide   | Hilmar      |
 |13:00-15:00, Monday  | Úa examples for new users      | Hilmar      |
-|15:00-17:00, Tuesday | Work on own modelling projects                          |                       |
+|15:00-17:00, Monday  | Work on own modelling projects                          |                       |
 |09:00-10:00, Tuesday | The finite-element method      | Hilmar      |
 |10:00-11:00, Tuesday | Mesh generation (deactivation, refinement)     | Brad Reed    |
 |11:00-12:00, Tuesday | New and recent features, and future plans                   | Hilmar      |
