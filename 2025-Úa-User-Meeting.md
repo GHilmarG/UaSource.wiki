@@ -55,7 +55,7 @@ Draft program (subject to changes)
 |                        | Ice model parameter optimisation using diagnostic runs | Jan De Rydt | 
 | 13:00-17:00 Wednesday  | Work on own modelling projects                        |                  |
 |09:00- 10:00, Thursday  | Thickness contraints, solution algorithm              |  Hilmar          |
-|10:00 - 10:30, Thursday | Parallel options                                      | Hilmar           |
+|10:00 - 10:30, Thursday | Calving                                               | Hilmar           |
 |10:30 - 12:00, Thursday | **User success stories:**                             |                   |
 |                        | Greenland: Inversions                                 | Majbritt       |
 |                        | Estimating basal melt rates on ice shelves            | Max Brils      |
