@@ -96,7 +96,7 @@ Draft program (subject to changes)
 
 
 <p align="center">
-  <img src = "../alpha/Data/2025UserMeeting.png">
+  <img src = "../alpha/Data/2025UserMeeting.jpg">
 </p>
 
 
