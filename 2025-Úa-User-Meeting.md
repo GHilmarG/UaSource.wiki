@@ -95,9 +95,10 @@ Draft program (subject to changes)
 | Vibha Gaddi        | Newcastle University   |                                                 [//]: <>  (V.Gaddi2@newcastle.ac.uk)
 
 
+<p align="center">
+  <img src = "../alpha/Data/2025UserMeeting.png">
+</p>
 
-
-![](C:\Users\pcnj6\OneDrive - Northumbria University - Production Azure AD\Shared\Ua Users - Info and Guides\Ua User Meeting 2025)
 
 
 
