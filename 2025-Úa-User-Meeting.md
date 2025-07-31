@@ -95,11 +95,4 @@ Draft program (subject to changes)
 | Vibha Gaddi        | Newcastle University   |                                                 [//]: <>  (V.Gaddi2@newcastle.ac.uk)
 
 
-<p align="center">
-  <img src = "../alpha/Data/2025UserMeeting.jpg">
-</p>
-
-
-
-
 ![](https://github.com/GHilmarG/UaSource/blob/cb69f4a2135adf5cc299794017f2c2e083155388/Data/2025UserMeeting.jpg)
