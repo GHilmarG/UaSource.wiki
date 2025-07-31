@@ -97,7 +97,7 @@ Draft program (subject to changes)
 
 
 
-
+![](C:\Users\pcnj6\OneDrive - Northumbria University - Production Azure AD\Shared\Ua Users - Info and Guides\Ua User Meeting 2025)
 
 
 
