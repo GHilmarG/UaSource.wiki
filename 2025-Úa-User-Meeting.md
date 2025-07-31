@@ -101,3 +101,5 @@ Draft program (subject to changes)
 
 
 
+
+![](https://github.com/GHilmarG/UaSource/blob/cb69f4a2135adf5cc299794017f2c2e083155388/Data/2025UserMeeting.jpg)
