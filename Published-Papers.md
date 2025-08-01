@@ -11,6 +11,8 @@ Hill, E. A., Gudmundsson, G. H., & Chandler, D. M. (2024). Ocean warming as a tr
 
 Morlighem, M., Goldberg, D., Barnes, J. M., Bassis, J. N., Benn, D. I., Crawford, A. J., Gudmundsson, G. H., & Seroussi, H. (2024). The West Antarctic Ice Sheet may not be vulnerable to marine ice cliff instability during the 21st century. Science Advances, 10(34), 1–6. https://doi.org/10.1126/sciadv.ado7794
 
+Seroussi, H., Pelle, T., Lipscomb, W. H., Abe-Ouchi, A., Albrecht, T., Alvarez-Solas, J., Asay-Davis, X., Barre, J. B., Berends, C. J., Bernales, J., Blasco, J., Caillet, J., Chandler, D. M., Coulon, V., Cullather, R., Dumas, C., Galton-Fenzi, B. K., Garbe, J., Gillet-Chaulet, F., … Zwinger, T. (2024). Evolution of the Antarctic Ice Sheet Over the Next Three Centuries From an ISMIP6 Model Ensemble. Earth’s Future, 12(9). https://doi.org/10.1029/2024EF004561
+
 Cheng, G., Morlighem, M., & Gudmundsson, G. H. (2024). Numerical stabilization methods for level-set-based ice front migration. Geoscientific Model Development, 17(16), 6227–6247. https://doi.org/10.5194/gmd-17-6227-2024
 
 De Rydt, J., & Naughten, K. (2024). Geometric amplification and suppression of ice-shelf basal melt in West Antarctica. The Cryosphere, 18(4), 1863–1888. https://doi.org/10.5194/tc-18-1863-2024
