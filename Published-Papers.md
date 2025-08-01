@@ -1,3 +1,6 @@
+
+Rosier, S. H. R., Gudmundsson, G. H., Jenkins, A., & Naughten, K. A. (2025). Calibrated sea level contribution from the Amundsen Sea sector, West Antarctica, under RCP8.5 and Paris 2C scenarios. The Cryosphere, 19(7), 2527–2557. https://doi.org/10.5194/tc-19-2527-2025
+
 Parsons, R., Sun, S., Gudmundsson, G. H., Wuite, J., & Nagler, T. (2024). Quantifying the buttressing contribution of landfast sea ice and melange to Crane Glacier, Antarctic Peninsula. The Cryosphere, 18(12), 5789–5801. https://doi.org/10.5194/tc-18-5789-2024
 
 Reed, B., Green, J. A. M., Jenkins, A., &#38; Gudmundsson, G. H. (2024). Melt sensitivity of irreversible retreat of Pine Island Glacier. The Cryosphere, 18 (10), 4567–4587. https://doi.org/10.5194/tc-18-4567-2024
