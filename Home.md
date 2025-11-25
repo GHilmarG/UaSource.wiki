@@ -66,7 +66,7 @@ then add that folder to the matlab path as:
      addpath(genpath('C:\Users\Me\Ua\UaSource')
 
 
-You can quickly test if everything is OK by going into the UaSource directory and at the matlab command line do:
+You can quickly test if everything is OK by going into the UaMain directory and at the matlab command line do:
 
     Ua [return]
 
