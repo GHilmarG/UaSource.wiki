@@ -1,4 +1,6 @@
 
+Stern, L., Gudmundsson, H., & Sayag, R. (2025). Nonlinear regime of radially spreading extensional flows. Part 1. Newtonian fluids. Journal of Fluid Mechanics, 1023. https://doi.org/10.1017/jfm.2025.10845
+
 Rosier, S. H. R., Gudmundsson, G. H., Jenkins, A., & Naughten, K. A. (2025). Calibrated sea level contribution from the Amundsen Sea sector, West Antarctica, under RCP8.5 and Paris 2C scenarios. The Cryosphere, 19(7), 2527–2557. https://doi.org/10.5194/tc-19-2527-2025
 
 Richter, O., Timmermann, R., Gudmundsson, G. H., & de Rydt, J. (2025). Coupling framework (1.0) for the Úa (2023b) ice sheet model and the FESOM-1.4 z-coordinate ocean model in an Antarctic domain. Geoscientific Model Development, 18(10), 2945–2960. https://doi.org/10.5194/gmd-18-2945-2025
