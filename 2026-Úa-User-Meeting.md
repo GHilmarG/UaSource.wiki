@@ -57,7 +57,7 @@ Draft program (subject to changes)
 |                        | Damage and A inversion, Antarctica Ice Shelves      | Athene  Demuth        |
 |                        | Coupled ice and ocean runs, Antarctica              | Brad Reed       |
 |                        | Calving algorithms, a model comparision             | Jim Jordan     |
-|                        |  ?                                  | ?     |
+|                        |  Subglacial discharge driven basal melt for Greenland Ice Shelves                              | Jo Zanker     |
 |13:00-16:00, Thursday   | work on own modelling projects                        |                 |
 | 16:00 -                | Social event                                          |                 |
 -----------------------------------------------------------------------------------------------------
