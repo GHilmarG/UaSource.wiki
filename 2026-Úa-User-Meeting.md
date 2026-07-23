@@ -8,7 +8,7 @@ We have reserved room ELA110 for the duration of the week.
 
 The meeting is in-person only. There is no course fee, and the meeting is suitable for both new and experienced users. Participants are expected to take care of their own travel and hotel arrangments.
 
-As in previous years, we expect first two mornings sessions to be primarily aimed and new users, and the following morning sessions mainly to involve presentations of ‘user success stories’.
+As in previous years, we expect first two mornings sessions to be primarily aimed at new users, and the following morning sessions mainly to involve presentations of ‘user success stories’.
 
 There is a social event (barbecue if weather allows) on Thursday evening, 30st July.
 
