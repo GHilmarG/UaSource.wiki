@@ -17,7 +17,7 @@ To register for the meeting write to hilmar.gudmundsson@northumbria.ac.uk
 To run Úa you will need a MATLAB licence. We recomend that participants, if possible, bring with them their own laptop with MATLAB installed.
 
 If you arrive before 10am on Monday, try to find the **HUB** area in the Ellison Building which is on second floor of the B-wing. 
-It is an open space for study and a good place to meet.
+It is an open space for study and a good place to meet. (However, it now seems likely that there will be some building works ongoing in that area during the week.)
 
 
 There is a social event (barbecue if weather allows) on Thursday evening, 30 July.
