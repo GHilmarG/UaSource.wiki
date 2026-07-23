@@ -77,8 +77,8 @@ Draft program (subject to changes)
 |                        | Ice model parameter optimisation using diagnostic runs | Jan De Rydt | 
 | 13:00-17:00 Wednesday  | Work on own modelling projects                        |                  |
 |09:00-09:30    Thursday  | Time-stepping algorithms                                |  Deborah          |
-|09:30 -12:00            | **User success stories: **                          |                             |
-|10:00 - 10:30, Thursday | Damage and A inversion, Antarctica Ice Shelves      | Athene           |
+|09:30 -12:00   Thursday  |  **User success stories:**                          |                        |
+|                        | Damage and A inversion, Antarctica Ice Shelves      | Athene           |
 |                        | Coupled ice and ocean runs, Antarctica              | Brad Reed       |
 |                        | Calving algorithms, a model comparision             | Jim Jordan     |
 |                        |  ?                                  | ?     |
