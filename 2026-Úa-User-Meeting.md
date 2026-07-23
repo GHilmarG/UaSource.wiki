@@ -16,41 +16,15 @@ To register for the meeting write to hilmar.gudmundsson@northumbria.ac.uk
 
 To run Úa you will need a MATLAB licence. We recomend that participants, if possible, bring with them their own laptop with MATLAB installed.
 
-
-
-
-
-
-# Úa User Meeting, 28-31 July, 2025 # 
-
-The 10th international Úa User Meeting meeting will be held from 28-31 July, 2025.
-
-The meeting takes place in the Ellison Building, Northumbria University, Newcastle University, NE1 8ST,
-https://maps.app.goo.gl/36JzJkL7Uyd3VAHt7
-
-We will be using Room ELA003 which is on the ground floor of the Ellison Building.
-
 If you arrive before 10am on Monday, try to find the **HUB** area in the Ellison Building which is on second floor of the B-wing. 
 It is an open space for study and a good place to meet.
 
-The meeting is in-person only. There is no course fee, and the meeting is suitable for both new and experienced users. Participants are expected
-to take care of their own travel and hotel arrangments.
 
-A draft schedule is provided below, and as in previous years, we expect first two mornings sessions to be primarily aimed and new users, and the following morning sessions mainly to involve presentations of ‘user success stories’.
-
-There is a social event (barbecue if weather allows) on Thursday evening, 31st July.
-
-[See also info on the IGS web pages.](https://www.igsoc.org/event/the-10th-annual-international-ua-user-meeting-2025)
-
-To register for the meeting write to hilmar.gudmundsson@northumbria.ac.uk
-
-**To run Úa you will need a MATLAB licence. We recomend that participants, if possible, bring with them their own laptop with MATLAB installed.**
+There is a social event (barbecue if weather allows) on Thursday evening, 30 July.
 
 **Úa Instruction Videos**: [Instruction Videos](https://livenorthumbriaac-my.sharepoint.com/:f:/g/personal/hilmar_gudmundsson_northumbria_ac_uk/EjeMBaDznHJJsruaO-YzBSMBrmmVDNIYU0z6xXp-Wqr5vQ?e=07v5nn)
 
 **Úa github webpage**: <http://ghilmarg.github.io/UaSource/>
-
-
 
 [**YouTube Channel**](https://www.youtube.com/channel/UCO8NHJqmgg_bwJx0xKJDwcA)
 
