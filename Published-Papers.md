@@ -6,7 +6,7 @@ Schelpe, C. A. O. and Gudmundsson, G. H.: On the theoretical limitations of join
 
 Sun, S., & Gudmundsson, G. H. (2026). The potential of Marine Ice Cliff Instability for Amundsen Sea glaciers revisited. Annals of Glaciology, 67, Article e15. https://doi.org/10.1017/aog.2026.10046
 
-Parsons R, Sun S, Gudmundsson GH. Calving rate linearly dependent on sub-aerial terminus cliff height at tidewater glaciers around the Antarctic Peninsula. Annals of Glaciology. 2025;66:e13. doi:10.1017/aog.2025.10008
+Parsons R, Sun S, Gudmundsson GH. Calving rate linearly dependent on sub-aerial terminus cliff height at tidewater glaciers around the Antarctic Peninsula. Annals of Glaciology. 2025. doi:10.1017/aog.2025.10008
 
 Stern, L., Gudmundsson, H., & Sayag, R. (2025). Nonlinear regime of radially spreading extensional flows. Part 1. Newtonian fluids. Journal of Fluid Mechanics, 1023. https://doi.org/10.1017/jfm.2025.10845
 
