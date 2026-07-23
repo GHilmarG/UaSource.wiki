@@ -91,41 +91,6 @@ Draft program (subject to changes)
 
 
 
-***
-
-| Participants       |   Institute                          |
-|--------------------|--------------------------------------|
-| Katherine Turner   | British Antarctic Survey, UK         |
-| Yide Chien         | Wuhan Unversity, China               |
-| Chenton Zhang      | Shanghai Jiao Tong University, China |
-| Ken Kondo          | Nagoya University, Japan             |
-| Deborah Rhee       | Oxford University, UK                |
-| Katherine Deakin   | Durham University, UK                | 
-| Majbritt Eckert    | University of Copenhagen, Denmark    |
-| Emily Hill         | Northumbria University, UK           |
-| Richard Parsons    | Northumbria University, UK           |
-| Jowan Barnes       | Northumbria University, UK           |
-| Dough  Benn        | University of St Andrews, UK         |
-| Brad Reed          | Northumbria University, UK           |
-| Sainan Sun         | Northumbria University, UK           |
-| Jan De Rydt        | Northumbria University, UK           |
-| Rosie Archer       | Northumbria University, UK           | 
-| Jo Zanker          | Northumbria University, UK           |
-| Chunxia Zhou       | Chinese Antarctic Center of Surveying and Mapping, Wuhan University|     [//]: <>  (zhoucx@whu.edu.cn)
-| Jinchun He         | Chinese Antarctic Center of Surveying and Mapping, Wuhan University|     [//]: <>  (taoismnature@hust.edu.cn)
-| Isabelle Wicks     | Northumbria University |
-| Vibha Gaddi        | Newcastle University   |                                                 [//]: <>  (V.Gaddi2@newcastle.ac.uk)
-
-
-![](https://github.com/GHilmarG/UaSource/blob/cb69f4a2135adf5cc299794017f2c2e083155388/Data/2025UserMeeting.jpg)
-
-
-
-
-
-
-
-
 
 
 
