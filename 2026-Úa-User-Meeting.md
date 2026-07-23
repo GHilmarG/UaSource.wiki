@@ -35,7 +35,7 @@ Draft program (subject to changes)
 |------------------------|--------------------------------|-------------|
 |10:00-10:30, Monday  | Introduction/Program           | Hilmar      |
 |10:00-11:00, Monday  | Úa - some new features          | Hilmar      |
-|11:00-11:30, Monday  | Úa - FAQ                       | Deborah      |
+|11:00-11:30, Monday  | Úa - FAQ                       | Deborah Rhee     |
 |13:00-15:00, Monday  | Úa examples for new users      | Hilmar      |
 |15:00-17:00, Monday  | Work on own modelling projects                          |                       |
 |09:00-10:00, Tuesday | The finite-element method      | Hilmar      |
@@ -48,13 +48,13 @@ Draft program (subject to changes)
 |                     | Greenland Outlet Glacier (calving)                      | Jowan Barnes       |
 |09:00-12:00, Wednesday  |  **User success stories:**                             |     |
 |                        | Diagnostic Model Calibration                          |  Jan De Rydt          |
-|                        | Greenland inversions and drivers                      | Majbritt    |
+|                        | Greenland inversions and drivers                      | Majbritt Kristin Eckert   |
 |                        | Ice model parameter optimisation using diagnostic runs | Jan De Rydt | 
-|                        | B inversions                                        |  Hilmar       |
+|                        | B inversions                                        |  Hilmar Gudmundsson     |
 | 13:00-17:00 Wednesday  | Work on own modelling projects                        |                  |
-|09:00-09:30    Thursday  | Time-stepping algorithms                                |  Deborah          |
+|09:00-09:30    Thursday  | Time-stepping algorithms                                |  Deborah Rehh         |
 |09:30 -12:00   Thursday  |  **User success stories:**                          |                        |
-|                        | Damage and A inversion, Antarctica Ice Shelves      | Athene           |
+|                        | Damage and A inversion, Antarctica Ice Shelves      | Athene  Demuth        |
 |                        | Coupled ice and ocean runs, Antarctica              | Brad Reed       |
 |                        | Calving algorithms, a model comparision             | Jim Jordan     |
 |                        |  ?                                  | ?     |
