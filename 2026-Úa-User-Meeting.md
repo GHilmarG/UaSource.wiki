@@ -50,7 +50,7 @@ Draft program (subject to changes)
 |                        | Diagnostic Model Calibration                          |  Jan De Rydt          |
 |                        | Greenland inversions and drivers                      | Majbritt Kristin Eckert   |
 | 13:00-17:00 Wednesday  | Work on own modelling projects                        |                  |
-|09:00-09:30    Thursday  | Time-stepping algorithms                                |  Deborah Reeh         |
+|09:00-09:30    Thursday  | Time-stepping algorithms                                |  Deborah Rhee         |
 |09:30 -12:00   Thursday  |  **User success stories:**                          |                        |
 |                        | Damage and A inversion, Antarctica Ice Shelves      | Athene  Demuth        |
 |                        | Coupled ice and ocean runs, Antarctica              | Brad Reed       |
