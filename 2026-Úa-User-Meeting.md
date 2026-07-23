@@ -39,7 +39,7 @@ Draft program (subject to changes)
 |13:00-15:00, Monday  | Úa examples for new users      | Hilmar      |
 |15:00-17:00, Monday  | Work on own modelling projects                          |                       |
 |09:00-10:00, Tuesday | The finite-element method      | Hilmar      |
-|10:00-11:00, Tuesday | Mesh generation (deactivation, refinement)     | Brad Reed    |
+|10:00-11:00, Tuesday | B inversion                                          | Hilmar    |
 |11:00-12:00, Tuesday | SUPG and shock-capture methods                          | Jowan      |
 |13:00-15:00, Tuesday | Work on own modelling projects                          |                       |
 |15:00-17:00, Tuesday | **User success stories:**                               |                       |
@@ -49,8 +49,7 @@ Draft program (subject to changes)
 |09:00-12:00, Wednesday  |  **User success stories:**                             |     |
 |                        | Diagnostic Model Calibration                          |  Jan De Rydt          |
 |                        | Greenland inversions and drivers                      | Majbritt Kristin Eckert   |
-|                        | Ice model parameter optimisation using diagnostic runs | Jan De Rydt | 
-|                        | B inversions                                        |  Hilmar Gudmundsson     |
+
 | 13:00-17:00 Wednesday  | Work on own modelling projects                        |                  |
 |09:00-09:30    Thursday  | Time-stepping algorithms                                |  Deborah Rehh         |
 |09:30 -12:00   Thursday  |  **User success stories:**                          |                        |
