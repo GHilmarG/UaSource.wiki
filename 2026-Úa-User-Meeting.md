@@ -49,7 +49,6 @@ Draft program (subject to changes)
 |09:00-12:00, Wednesday  |  **User success stories:**                             |     |
 |                        | Diagnostic Model Calibration                          |  Jan De Rydt          |
 |                        | Greenland inversions and drivers                      | Majbritt Kristin Eckert   |
-
 | 13:00-17:00 Wednesday  | Work on own modelling projects                        |                  |
 |09:00-09:30    Thursday  | Time-stepping algorithms                                |  Deborah Rehh         |
 |09:30 -12:00   Thursday  |  **User success stories:**                          |                        |
