@@ -1,3 +1,6 @@
+ 
+
+Barnes, J. M., Gudmundsson, G. H., Goldberg, D. N., and Sun, S.: Modelling the sensitivity of ice loss to calving front retreat rates in the Amundsen Sea Embayment, West Antarctica, The Cryosphere, 20, 777–790, https://doi.org/10.5194/tc-20-777-2026, 2026.
 
 Stern, L., Gudmundsson, H., & Sayag, R. (2025). Nonlinear regime of radially spreading extensional flows. Part 1. Newtonian fluids. Journal of Fluid Mechanics, 1023. https://doi.org/10.1017/jfm.2025.10845
 
