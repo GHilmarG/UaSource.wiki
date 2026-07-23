@@ -4,6 +4,8 @@ Barnes, J. M., Gudmundsson, G. H., Goldberg, D. N., and Sun, S.: Modelling the s
 
 Schelpe, C. A. O. and Gudmundsson, G. H.: On the theoretical limitations of joint inversion for basal slipperiness and effective viscosity in ice-flow models, EGUsphere [preprint], https://doi.org/10.5194/egusphere-2026-1313, 2026.
 
+Sun, S., & Gudmundsson, G. H. (2026). The potential of Marine Ice Cliff Instability for Amundsen Sea glaciers revisited. Annals of Glaciology, 67, Article e15. https://doi.org/10.1017/aog.2026.10046
+
 Stern, L., Gudmundsson, H., & Sayag, R. (2025). Nonlinear regime of radially spreading extensional flows. Part 1. Newtonian fluids. Journal of Fluid Mechanics, 1023. https://doi.org/10.1017/jfm.2025.10845
 
 Rosier, S. H. R., Gudmundsson, G. H., Jenkins, A., & Naughten, K. A. (2025). Calibrated sea level contribution from the Amundsen Sea sector, West Antarctica, under RCP8.5 and Paris 2C scenarios. The Cryosphere, 19(7), 2527–2557. https://doi.org/10.5194/tc-19-2527-2025
