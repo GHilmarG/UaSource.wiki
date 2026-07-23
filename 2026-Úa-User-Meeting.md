@@ -70,16 +70,16 @@ Draft program (subject to changes)
 |                     | Crane glacier (calving)                                 | Richard Parsons       |
 |                     | Greenland Ice Sheet modelling                           | Emily Hill           |
 |                     | Greenland Outlet Glacier (calving)                      | Jowan Barnes       |
-|09:00-12:00, Wednesday  |  **User success stories:**                             |  Hilmar     |
+|09:00-12:00, Wednesday  |  **User success stories:**                             |     |
 |                        | Diagnostic Model Calibration                          |  Jan De Rydt          |
 |                        | Greenland inversions and drivers                      | Majbritt    |
 |                        | B inversions                                        |  Hilmar       |
 |                        | Ice model parameter optimisation using diagnostic runs | Jan De Rydt | 
 | 13:00-17:00 Wednesday  | Work on own modelling projects                        |                  |
 |09:00-09:30    Thursday  | Time-stepping algorithms                                |  Deborah          |
-|09:30 -12:00             | **User success stories: **
-|10:00 - 10:30, Thursday | Damage and A inversion, Antarctica Ice Shelves                              | Chiara           |
-|                        | Coupled ice and ocean runs, Antarctica                    | Brad Reed       |
+|09:30 -12:00            | **User success stories: **                          |                             |
+|10:00 - 10:30, Thursday | Damage and A inversion, Antarctica Ice Shelves      | Athene           |
+|                        | Coupled ice and ocean runs, Antarctica              | Brad Reed       |
 |                        | Calving algorithms, a model comparision             | Jim Jordan     |
 |                        |  ?                                  | ?     |
 |13:00-16:00, Thursday   | work on own modelling projects                        |                 |
