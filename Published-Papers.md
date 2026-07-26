@@ -2,6 +2,8 @@ Yung, C. K., Asay-Davis, X. S., Adcroft, A., Bull, C. Y. S., De Rydt, J., Dinnim
 
 Reese, R., De Rydt, J., & Naughten, K. A. (2026). Ice-sheet–ocean interactions and the reversibility of a regime shift beneath Filchner-Ronne ice shelf. Journal of Geophysical Research: Oceans, 131, e2025JC023952. https://doi.org/10.1029/2025JC023952
 
+Reed, B., De Rydt, J., Naughten, K. A., and Goldberg, D. N.: Calibration of a coupled ice sheet-ocean model using observations of ice dynamics and basal melt in West Antarctica, EGUsphere [preprint], https://doi.org/10.5194/egusphere-2026-931, 2026.
+
 Barnes, J. M., Gudmundsson, G. H., Goldberg, D. N., and Sun, S.: Modelling the sensitivity of ice loss to calving front retreat rates in the Amundsen Sea Embayment, West Antarctica, The Cryosphere, 20, 777–790, https://doi.org/10.5194/tc-20-777-2026, 2026.
 
 Schelpe, C. A. O. and Gudmundsson, G. H.: On the theoretical limitations of joint inversion for basal slipperiness and effective viscosity in ice-flow models, EGUsphere [preprint], https://doi.org/10.5194/egusphere-2026-1313, 2026.
