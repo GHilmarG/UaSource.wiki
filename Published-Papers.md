@@ -1,4 +1,4 @@
- 
+Reese, R., De Rydt, J., & Naughten, K. A. (2026). Ice-sheet–ocean interactions and the reversibility of a regime shift beneath Filchner-Ronne ice shelf. Journal of Geophysical Research: Oceans, 131, e2025JC023952. https://doi.org/10.1029/2025JC023952
 
 Barnes, J. M., Gudmundsson, G. H., Goldberg, D. N., and Sun, S.: Modelling the sensitivity of ice loss to calving front retreat rates in the Amundsen Sea Embayment, West Antarctica, The Cryosphere, 20, 777–790, https://doi.org/10.5194/tc-20-777-2026, 2026.
 
