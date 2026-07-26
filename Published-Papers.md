@@ -1,3 +1,5 @@
+Yung, C. K., Asay-Davis, X. S., Adcroft, A., Bull, C. Y. S., De Rydt, J., Dinniman, M. S., Galton-Fenzi, B. K., Goldberg, D., Gwyther, D. E., Hallberg, R., Harrison, M., Hattermann, T., Holland, D. M., Holland, D., Holland, P. R., Jordan, J. R., Jourdain, N. C., Kusahara, K., Marques, G., Mathiot, P., Menemenlis, D., Morrison, A. K., Nakayama, Y., Sergienko, O., Smith, R. S., Stern, A., Timmermann, R., and Zhou, Q.: Results of the second Ice Shelf–Ocean Model Intercomparison Project (ISOMIP+), The Cryosphere, 20, 2053–2088, https://doi.org/10.5194/tc-20-2053-2026, 2026.
+
 Reese, R., De Rydt, J., & Naughten, K. A. (2026). Ice-sheet–ocean interactions and the reversibility of a regime shift beneath Filchner-Ronne ice shelf. Journal of Geophysical Research: Oceans, 131, e2025JC023952. https://doi.org/10.1029/2025JC023952
 
 Barnes, J. M., Gudmundsson, G. H., Goldberg, D. N., and Sun, S.: Modelling the sensitivity of ice loss to calving front retreat rates in the Amundsen Sea Embayment, West Antarctica, The Cryosphere, 20, 777–790, https://doi.org/10.5194/tc-20-777-2026, 2026.
