@@ -44,7 +44,7 @@ Draft program (subject to changes)
 |13:00-15:00, Tuesday | Work on own modelling projects                          |                       |
 |15:00-17:00, Tuesday | **User success stories:**                               |                       |
 |                     | Crane glacier (calving)                                 | Richard Parsons       |
-|                     | Greenland Ice Sheet modelling                           | Emily Hill           |
+|                       | Calving algorithms, a model comparision             | Jim Jordan     |
 |                     | Greenland Outlet Glacier (calving)                      | Jowan Barnes       |
 |09:00-12:00, Wednesday  |  **User success stories:**                             |     |
 |                        | Diagnostic Model Calibration                          |  Jan De Rydt          |
@@ -54,7 +54,7 @@ Draft program (subject to changes)
 |09:30 -12:00   Thursday  |  **User success stories:**                          |                        |
 |                        | Damage and A inversion, Antarctica Ice Shelves      | Athene  Demuth        |
 |                        | Coupled ice and ocean runs, Antarctica              | Brad Reed       |
-|                        | Calving algorithms, a model comparision             | Jim Jordan     |
+|                     | Greenland Ice Sheet modelling                           | Emily Hill           |
 |                        |  Subglacial discharge driven basal melt for Greenland Ice Shelves                              | Jo Zanker     |
 |13:00-16:00, Thursday   | work on own modelling projects                        |                 |
 | 16:00 -                | Social event                                          |                 |
