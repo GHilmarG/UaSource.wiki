@@ -34,7 +34,7 @@ Draft program (subject to changes)
 | Date and time          | Topic                          | Speaker |
 |------------------------|--------------------------------|-------------|
 |10:00-10:30, Monday  | Introduction/Program           | Hilmar      |
-|10:00-11:00, Monday  | Úa - some new features          | Hilmar      |
+|10:30-11:00, Monday  | Úa - some new features          | Hilmar      |
 |11:00-11:30, Monday  | Úa - FAQ                       | Deborah Rhee     |
 |13:00-15:00, Monday  | Úa examples for new users      | Hilmar      |
 |15:00-17:00, Monday  | Work on own modelling projects                          |                       |
