@@ -11,7 +11,7 @@
 A week-long international user meeting and workshop is held annually. Next meeting is sceduled for 12-15 August, 2025. see: https://www.igsoc.org/event/the-annual-international-ua-user-meeting-2024
 
 
-[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.22016902.svg)](https://doi.org/10.5281/zenodo.22016902)
+![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.22016902.svg)](https://doi.org/10.5281/zenodo.22016902)
 
 Examples of simulations using this code can be found in our [YouTube channel](https://www.youtube.com/channel/UCO8NHJqmgg_bwJx0xKJDwcA).
 
