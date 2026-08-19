@@ -10,7 +10,7 @@
 
 A week-long international user meeting and workshop is held annually. Next meeting is sceduled for 26-29 July, 2027.
 
-<a href="https://doi.org/10.5281/zenodo.22016902"><img src="https://zenodo.org/badge/DOI/10.5281/zenodo.22016902.svg" alt="DOI"></a>
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.22016902.svg)](https://doi.org/10.5281/zenodo.22016902
 
 <a href="https://doi.org/10.5281/zenodo.22016902"><img src="https://zenodo.org/badge/DOI/10.5281/zenodo.22016902.svg" alt="DOI"></a>
 
