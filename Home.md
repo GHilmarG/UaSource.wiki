@@ -12,7 +12,7 @@ A week-long international user meeting and workshop is held annually. Next meeti
 
 <a href="https://doi.org/10.5281/zenodo.22016902"><img src="https://zenodo.org/badge/DOI/10.5281/zenodo.22016902.svg" alt="DOI"></a>
 
-
+<a href="https://doi.org/10.5281/zenodo.22016902"><img src="https://zenodo.org/badge/DOI/10.5281/zenodo.22016902.svg" alt="DOI"></a>
 
 Examples of simulations using this code can be found in our [YouTube channel](https://www.youtube.com/channel/UCO8NHJqmgg_bwJx0xKJDwcA).
 
